@@ -1,87 +1,21 @@
 # ServeLoad
 
-**Cybersecurity – verständlich, ohne Drama.**
+> Projektstatus: Eingestellt
 
-ServeLoad ist ein öffentliches Informations- und Aufklärungsprojekt rund um digitale Sicherheit.
+ServeLoad war ein persönliches Webprojekt zur verständlichen
+Vermittlung von Grundlagen der digitalen Sicherheit.
 
-Ziel ist es, Cybersecurity verständlich, alltagstauglich und ohne unnötige Panikmache zu erklären. Der Schwerpunkt liegt auf Grundlagen, realistischen Risiken, praktischen Schutzmaßnahmen sowie Orientierung für Familien, Eltern, Kinder und Jugendliche.
+Die aktive Entwicklung wurde eingestellt.
+Dieses Repository bleibt als historischer Entwicklungsstand erhalten.
 
-## Live-Website
-
-https://serveload.de
-
-## Inhalte
-
-ServeLoad behandelt unter anderem:
-
-- Grundlagen der Cybersecurity,
-- typische digitale Risiken und Betrugsmaschen,
-- Schutz von Konten, Geräten und persönlichen Daten,
-- Mehr-Faktor-Authentifizierung und Wiederherstellung,
-- Backups und grundlegende Sicherheitsstrukturen,
-- digitale Sicherheit im Familienalltag,
-- problematische Kontaktaufnahmen, Manipulation und Gruppendruck,
-- konkrete Handlungsmöglichkeiten, wenn bereits etwas passiert ist.
-
-## Seiten
-
-```text
-/
-├── index.html
-├── CNAME
-├── LICENSE.md
-├── README.md
-├── pages/
-│   ├── -datenschutz.html
-│   ├── -impressum.html
-│   ├── fuer_eltern.html
-│   ├── gibt_es_schutz.html
-│   ├── was_bedeutet_cybersecurity.html
-│   └── was_ist_serveload.html
-├── script/
-│   └── background.js
-└── style/
-    ├── base.css
-    ├── background.css
-    ├── components.css
-    ├── home.css
-    └── pages.css
-```
-
-## Technik
+## Technologien
 
 - HTML
 - CSS
-- Vanilla JavaScript
+- JavaScript
 - GitHub Pages
-- eigene Domain über IONOS
 
-Die Website verwendet keine eigenen Analyse- oder Werbetracker und setzt selbst keine Cookies zu Analyse- oder Werbezwecken.
+## Weiterentwicklung
 
-## Projektstruktur
-
-Die Styles sind nach Zuständigkeit getrennt:
-
-- `base.css` – globale Grundlagen und Variablen
-- `components.css` – wiederverwendbare Komponenten
-- `background.css` – animierter Seitenhintergrund
-- `home.css` – ausschließlich Startseite
-- `pages.css` – ausschließlich Unterseiten
-
-Die Unterseiten verwenden ein gemeinsames Layout mit Header, Navigation, Inhaltsbereichen, Seitenleiste und Footer.
-
-## Feedback und Kontakt
-
-Fragen, Hinweise, Korrekturen oder Interesse an einer Mitarbeit:
-
-**kontakt@serveload.de**
-
-## Lizenz
-
-ServeLoad ist **source-available**, aber nicht zur freien Weiterverbreitung oder zum öffentlichen Re-Hosting freigegeben.
-
-Details stehen in [`LICENSE.md`](LICENSE.md).
-
-## Status
-
-ServeLoad ist in Version 1.0 veröffentlicht.
+Meine aktuellen Projekte findest du auf
+https://parndt.dev
